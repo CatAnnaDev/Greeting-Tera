@@ -1,0 +1,10 @@
+{
+	"disableAutoUpdate": true,
+	"name": "greeter",
+	"author": "CatAnnaDev",
+	"description": "Greet a nearby player by name with the greet emote and a custom or random chat line",
+	"options": {
+		"niceName": "Greeter",
+		"guiName": "Greeter"
+	}
+}

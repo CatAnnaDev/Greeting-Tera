@@ -1,0 +1,23 @@
+{
+    "useDefault": true,
+    "defaultRandom": true,
+    "alwaysRandom": false,
+    "autoGreetBack": false,
+    "autoGreetBackMinDelay": 600,
+    "autoGreetBackMaxDelay": 1400,
+    "autoGreetBackCooldown": 15000,
+    "autoGreetBackRange": 150,
+    "apis": {
+        "slip": false,
+        "foaas": false,
+        "forismatic": false,
+        "dadjoke": false,
+        "kanye": false,
+        "taylor": false,
+        "evilinsult": false,
+        "joke": false,
+        "norse": false,
+        "quotable": false,
+        "fisenko": false
+    }
+}
